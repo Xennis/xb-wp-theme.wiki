@@ -1,4 +1,4 @@
-## Example home page
+## Example
 
 ```html
 <section id="projects" class="dark">
